@@ -1,0 +1,36 @@
+{
+  "Lab project 1.ipynb": {
+    "sha256": "34aabe0a8355accd37e7659288f2dec9f9e57405e855cb2c679196a152e84d87",
+    "source": "author home notebook",
+    "clinical_preprocessing_code_present": false,
+    "saved_clinical_outputs_present": false
+  },
+  "Lab project 2.ipynb": {
+    "sha256": "34b968e0f502e9b3bc265eec07f702c1b9921b3b591fa5c110fd0c7352e05a12",
+    "source": "author home notebook",
+    "clinical_preprocessing_code_present": false,
+    "saved_clinical_outputs_present": false
+  },
+  "Lab project 3.ipynb": {
+    "sha256": "01f013ae3d2c429d0b7c60e3eaf130f1cc5b6dfbd87be93f64baf787ba2bd11e",
+    "source": "author home notebook",
+    "clinical_preprocessing_code_present": true,
+    "saved_clinical_outputs_present": false
+  },
+  "Lab project.ipynb": {
+    "sha256": "5df62024b5d67a802a191b3650dc27f6b0306044d7acf024f4c6b9b032a9be9a",
+    "source": "author home notebook",
+    "clinical_preprocessing_code_present": false,
+    "saved_clinical_outputs_present": false
+  },
+  "Lab project 2-2.ipynb": {
+    "sha256": "d67b70f8b23738aa3a95a74ae375ecda2ad58c286a86c041c4d5a74487e8c4b0",
+    "source": "pre-existing repository notebook",
+    "saved_clinical_outputs_present": false
+  },
+  "Lab project 2-3.ipynb": {
+    "sha256": "f86907c869e1babd672507731be8f7adfbe2efa47fe07ad1e586dd23b861848e",
+    "source": "pre-existing repository notebook",
+    "saved_clinical_outputs_present": false
+  }
+}

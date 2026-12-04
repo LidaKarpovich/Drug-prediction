@@ -34,7 +34,7 @@ These are research prediction tasks, not validated treatment recommendations.
 | `scripts/` | Synthetic experiment runner and aggregate-result exporter |
 | `tests/` | Regression checks for splits, epoch selection, note availability and model heads |
 | `results/published/` | Aggregate metrics and provenance; no patient-level arrays |
-| `Lab project*.ipynb` | Original notebooks from the training-strategy study, preserved for reference |
+| `Lab project*.ipynb` | Original synthetic notebooks and the phase-training study; see [notebook guide](docs/NOTEBOOKS.md) |
 
 ## Installation
 
@@ -48,7 +48,7 @@ python -m pip install -r requirements.txt
 python -m unittest discover -s tests -v
 ```
 
-The original notebooks also use optional packages such as Matplotlib, CatBoost and LightGBM. They are historical exploratory notebooks; the maintained entry points are the scripts in `src/`.
+The original notebooks also use JupyterLab, Matplotlib, CatBoost, LightGBM, Optuna and Plotly. Install their optional dependencies with `python -m pip install -r requirements-notebooks.txt`. Start with [Lab project 3.ipynb](Lab%20project%203.ipynb) for the original synthetic training-schedule study; the [notebook guide](docs/NOTEBOOKS.md) describes all versions. These are historical exploratory notebooks; the maintained entry points are the scripts in `src/`.
 
 ## Run a synthetic comparison
 
