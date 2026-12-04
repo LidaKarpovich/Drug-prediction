@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this repository when using the implementation or experiment summaries."
+title: "DrugMoE: joint prediction of medication prescriptions and doses"
+type: software
+authors:
+  - family-names: Karpovich
+    given-names: Lida
+repository-code: "https://github.com/LidaKarpovich/Drug-prediction"
+abstract: "Research implementation of multi-task neural networks and independent XGBoost baselines, with training-schedule experiments and aggregate synthetic and clinical evaluation results."
